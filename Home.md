@@ -7,7 +7,7 @@
 
 목차
 
-0. [Home](https://github.com/daahunii/DVM_project/wiki)
+0. [Home](https://github.com/Project-jung/DVM_project/wiki)
 
 1. 서비스
 
